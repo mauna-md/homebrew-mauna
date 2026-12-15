@@ -1,6 +1,6 @@
 cask "mauna" do
-  version "0.13.1"
-  sha256 "a8749568dbe23801c84260ca209a7590dc3611dd61668f109c407baa14904b5b"
+  version "0.14.1"
+  sha256 "f216d5280821d8205b2bc9e61006ab2f669ad68f5a678b626527f527b49aa1de"
 
   url "https://updates.mauna.md/#{version}/Mauna_#{version}_universal.dmg"
   name "Mauna"
